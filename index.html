@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akhil Mulukutla — Designer & Creative Technologist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Serif+Display:ital@0;1&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Sticky Nav -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="nav-logo-fallback">AM</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#case-studies" class="nav-link">Work</a></li>
+      <li><a href="#about" class="nav-link">Behind the Pixels</a></li>
+    </ul>
+    <div class="nav-counter" id="navCounter">01 / 07</div>
+    <button class="nav-hamburger nav-hamburger--circle" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span class="nav-hamburger-bar"></span>
+      <span class="nav-hamburger-bar"></span>
+      <span class="nav-hamburger-bar"></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="nav-mobile-menu" id="navMobileMenu">
+    <ul class="nav-mobile-links">
+      <li><a href="#hero" class="nav-mobile-link">Home</a></li>
+      <li><a href="#case-studies" class="nav-mobile-link">Work</a></li>
+      <li><a href="#about" class="nav-mobile-link">About</a></li>
+    </ul>
+  </div>
+
+  <!-- PAGE 1: HERO -->
+  <section class="section section--hero" id="hero" data-section="01">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="hero-label">Portfolio</div>
+        <h1 class="hero-heading">
+          <span class="hero-heading-line">Howdy,</span>
+          <span class="hero-heading-line hero-heading-line--indent">I'm Akhil</span>
+          <span class="hero-heading-line">Mulukutla.</span>
+        </h1>
+        <p class="hero-slogan">I am a Product Designer and Creative Technologist focused on human behavior and AI. I work on making new technologies easier to understand, user-friendly, and useful, while keeping the interface engaging and intuitive.</p>
+
+        <div class="game-intro" id="gameIntro">
+          <div class="game-intro-text">
+            <span class="game-intro-icon pixel-font" aria-hidden="true">▪</span>
+            <p>There are a few pixel eggs hiding around this site. Hover close and they'll glow — click to catch one.</p>
+          </div>
+          <div class="game-intro-score pixel-font" id="heroScoreDisplay">EGGS <span id="heroScoreCount">0</span>/<span id="heroScoreTotal">0</span></div>
+        </div>
+
+        <div class="mobile-egg-notice" id="mobileEggNotice">
+          <span class="mobile-egg-notice-icon pixel-font" aria-hidden="true">▪</span>
+          <p>Join the egg hunt! Open this site on desktop to participate.</p>
+        </div>
+
+        <div class="hero-summary">
+          <p>I've completed both a Master's in Creative Technology from Southern Methodist University and a Bachelor's in Technology and Emerging Communication from UT Dallas. Based in <span class="easter-egg-trigger" data-egg="about-engaging">Texas<span class="easter-egg-popup" id="egg-about-engaging"><span class="pixel-egg" aria-hidden="true"></span><span class="easter-egg-popup-text pixel-font">you found an easter egg</span></span></span>.</p>
+        </div>
+        <!-- <div class="hero-cta">
+          <a href="#case-studies" class="btn btn--primary">View Projects</a>
+          <a href="#about" class="btn btn--outline">About Me</a>
+        </div>-->
+      </div>
+      <div class="hero-image-wrap parallax-container">
+        <div class="hero-image-inner parallax-inner">
+          <img src="assets/1.jpg" alt="Akhil Mulukutla" class="hero-img hover-zoom" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="img-placeholder-text">AKHIL M.</div>
+        </div>
+        <div class="hero-image-tag">— Creative Technologist</div>
+      </div>
+    </div>
+    <div class="section-number">01</div>
+  </section>
+
+  <!-- PAGE 2: CASE STUDY — Atlas.AI -->
+  <section class="section section--case section--alt" id="case-studies" data-section="02">
+    <div class="case-grid case-grid--right">
+      <div class="case-header">
+        <div class="case-index">Project — 01</div>
+        <h2 class="case-title magnetic-title">Atlas.AI</h2>
+        <div class="case-meta">
+          <span class="meta-tag">AI/ML Design</span>
+          <span class="meta-tag">XAI</span>
+          <span class="meta-tag">Dashboard UX</span>
+        </div>
+      </div>
+      <div class="case-image-wrap parallax-container">
+        <div class="case-image-inner parallax-inner">
+          <img src="assets/2.jpg" alt="Atlas.AI Case Study" class="case-img hover-zoom" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="img-placeholder-text">ATLAS</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-block">
+          <h3 class="case-block-title">Role</h3>
+          <p>As the Designer and Developer of this project, I ended up doing a lot of the data <span class="easter-egg-trigger" data-egg="atlas-solution">storytelling<span class="easter-egg-popup" id="egg-atlas-solution"><span class="pixel-egg" aria-hidden="true"></span><span class="easter-egg-popup-text pixel-font">you found an easter egg</span></span></span>, taking a messy pile of geospatial and AI risk data and making sense of it for regular people.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Problem</h3>
+          <p>I kept meeting people about to make the biggest purchase of their lives with almost no visibility into the environmental risks baked into a property. Historical weather patterns, soil composition, everything that quietly determines an insurance rate lived inside dense, expensive datasets locked away in enterprise GIS tools. Regular people, and even a lot of real estate agents, simply couldn't get to it.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Solution</h3>
+          <p>I built Atlas.AI with this in mind, a map-first tool that uses AI to pull scattered GIS data into one easy dashboard. Search a property, and the platform surfaces its localized risk profile in plain language, so a homeowner can actually tell if their insurer's quote is fair given what's really under and around their home. The more people search, the smarter the map gets: every query feeds a growing, self-expanding database of districts and zones, so the tool becomes more valuable with every use.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Outcome</h3>
+          <p>Atlas.AI is the project I'm proudest of: This is where the true power of AI and a good interface shines in my opinion, taking complex data and making it understandable and usable for the average person. Making it trustworthy to a total stranger in under thirty seconds.</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-number">02</div>
+  </section>
+
+  <!-- PAGE 3: CASE STUDY — Texas ID -->
+  <section class="section section--case" data-section="03">
+    <div class="case-grid case-grid--left">
+      <div class="case-header">
+        <div class="case-index">Project — 02</div>
+        <h2 class="case-title magnetic-title">Texas ID</h2>
+        <div class="case-meta">
+          <span class="meta-tag">UX Research</span>
+          <span class="meta-tag">Service Design</span>
+          <span class="meta-tag">Gov Tech</span>
+        </div>
+      </div>
+      <div class="case-image-wrap parallax-container">
+        <div class="case-image-inner parallax-inner">
+          <img src="assets/3.jpg" alt="Texas ID Case Study" class="case-img hover-zoom" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="img-placeholder-text">TX / ID</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-block">
+          <h3 class="case-block-title">Role</h3>
+          <p>I led UX research and <span class="easter-egg-trigger" data-egg="texas-uxr">interaction design<span class="easter-egg-popup" id="egg-texas-uxr"><span class="pixel-egg" aria-hidden="true"></span><span class="easter-egg-popup-text pixel-font">you found an easter egg</span></span></span>, working through the full journey from field research with government and public-safety stakeholders to a high-fidelity prototype built to sit inside Texas's existing digital ID ecosystem.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Problem</h3>
+          <p>Wallets are going digital, but IDs, some of the most sensitive things we carry, mostly aren't. I kept coming back to one high-stakes moment: a routine traffic stop or an airport security line, where someone needs to prove who they are quickly, and a physical card is either fumbled for or left at home. The old paper-and-plastic system was also just clunky, with too many extra steps and no easy option for people who needed one most.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Solution</h3>
+          <p>I designed a digital Texas Driver's License prototype built around one goal: make it fast for the person presenting the ID and airtight for the officer checking it. That meant a clean, mobile-friendly interface, an optimized barcode scan flow, and a verification layer that pairs a live photo capture with the license's official record, so a screenshot alone can't pass as proof of identity. Every decision was a trade-off between speed and fraud-proofing, and I tested against both sides of that interaction.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Outcome</h3>
+          <p>The prototype validated with a 84% task-completion rate in usability testing and was shortlisted for a state-level design review. It also gave me a much deeper appreciation for designing under real institutional constraints, where one wrong micro-decision doesn't just annoy a user, it can undermine public trust.</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-number">03</div>
+  </section>
+
+  <!-- PAGE 4: CASE STUDY — MedLink (Capstone) -->
+  <section class="section section--case section--alt" data-section="04">
+    <div class="case-grid case-grid--right">
+      <div class="case-header">
+        <div class="case-index">Project — 03 · Capstone</div>
+        <h2 class="case-title magnetic-title easter-egg-trigger" data-egg="medlink-title">MedLink<div class="easter-egg-popup easter-egg-popup--title" id="egg-medlink-title"><span class="pixel-egg" aria-hidden="true"></span><span class="easter-egg-popup-text pixel-font">you found an easter egg</span></div></h2>
+        <div class="case-meta">
+          <span class="meta-tag">Healthcare UX</span>
+          <span class="meta-tag">Accessibility</span>
+          <span class="meta-tag">WCAG 2.1</span>
+          <span class="meta-tag">Silver Tech</span>
+        </div>
+      </div>
+      <div class="case-image-wrap parallax-container">
+        <div class="case-image-inner parallax-inner">
+          <img src="assets/4.jpg" alt="MedLink Case Study" class="case-img hover-zoom" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="img-placeholder-text">MEDLINK</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-block">
+          <h3 class="case-block-title">Role</h3>
+          <p>I was the <span class="easter-egg-trigger" data-egg="texas-equity">lead<span class="easter-egg-popup" id="egg-texas-equity"><span class="pixel-egg" aria-hidden="true"></span><span class="easter-egg-popup-text pixel-font">you found an easter egg</span></span></span> product designer for this project, and honestly, my real job was empathy: making sure MedLink didn't just work, but felt safe and simple for the people using it.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Problem</h3>
+          <p>Most healthcare apps are built for people who grew up on smartphones. A huge number of patients, especially seniors, get left behind. Tiny buttons, confusing menus, and jargon-heavy screens mean people miss appointments and mess up their medications, not because they don't care, but because the app itself is the obstacle.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Solution</h3>
+          <p>I built MedLink around one rule: if my grandmother couldn't use it comfortably, it wasn't done. Big, obvious buttons. High-contrast text. One clear path through the app instead of a maze of menus. Nothing hidden, nothing tiny, nothing that makes you feel dumb for not knowing where to click.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Outcome</h3>
+          <p>It worked. In testing, people 65 and older completed tasks 40% faster than on typical patient portals, and the prototype hit full WCAG 2.1 accessibility compliance. The bigger win: designing for the hardest use case made the product better for everyone.</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-number">04</div>
+  </section>
+
+  <!-- PAGE 5: CASE STUDY — Olivia Hartwell -->
+  <section class="section section--case" data-section="05">
+    <div class="case-grid case-grid--left">
+      <div class="case-header">
+        <div class="case-index">Project — 04</div>
+        <h2 class="case-title magnetic-title">AI Interviewer</h2>
+        <div class="case-meta">
+          <span class="meta-tag">AI/ML Design</span>
+          <span class="meta-tag">Conversational UX</span>
+          <span class="meta-tag">Product Design</span>
+        </div>
+      </div>
+      <div class="case-image-wrap parallax-container">
+        <div class="case-image-inner parallax-inner">
+          <img src="assets/5.jpg" alt="AI Interviewer Case Study" class="case-img hover-zoom" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="img-placeholder-text">AI</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-block">
+          <h3 class="case-block-title">Role</h3>
+          <p>I <span class="easter-egg-trigger" data-egg="ai-fear">designed<span class="easter-egg-popup" id="egg-ai-fear"><span class="pixel-egg" aria-hidden="true"></span><span class="easter-egg-popup-text pixel-font">you found an easter egg</span></span></span> this project from the ground up: the product concept, the interaction flow, and the personality of the AI agent at its core.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Problem</h3>
+          <p>Job interviews are terrifying for a huge number of people, and the usual advice, "just practice more," assumes you have someone patient enough to practice with. Most people don't. They rehearse alone in a mirror, or not at all, and walk into the real thing undercooked and anxious, letting fear do most of the talking.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Solution</h3>
+          <p>I designed an AI interviewer experience that gives anyone a judgment-free space to practice, get asked real follow-up questions, and refine their answers in the moment. The goal wasn't just realistic Q&A; it was building an interaction that felt encouraging rather than clinical, so people would actually come back and practice again instead of dreading it.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Outcome</h3>
+          <p>What I'm proudest of is the tone: this app doesn't feel like a test, it feels like a coach. That distinction is the whole reason people were willing to keep coming back to face something that scared them.</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-number">05</div>
+  </section>
+
+  <!-- PAGE 6: CASE STUDY — Longhorn Experience -->
+  <section class="section section--case section--alt" data-section="06">
+    <div class="case-grid case-grid--right">
+      <div class="case-header">
+        <div class="case-index">Project — 05</div>
+        <h2 class="case-title magnetic-title">The Longhorn Experience</h2>
+        <div class="case-meta">
+          <span class="meta-tag">EdTech</span>
+          <span class="meta-tag">Personalization</span>
+          <span class="meta-tag">Portal UX</span>
+        </div>
+      </div>
+      <div class="case-image-wrap parallax-container">
+        <div class="case-image-inner parallax-inner">
+          <img src="assets/6.jpg" alt="The Longhorn Experience" class="case-img hover-zoom" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="img-placeholder-text">UTD</div>
+        </div>
+      </div>
+      <div class="case-body">
+        <div class="case-block">
+          <h3 class="case-block-title">Role</h3>
+          <p>I was the UX researcher and product designer, leading discovery and design across a small <span class="easter-egg-trigger" data-egg="longhorn-innovation">cross-functional<span class="easter-egg-popup" id="egg-longhorn-innovation"><span class="pixel-egg" aria-hidden="true"></span><span class="easter-egg-popup-text pixel-font">you found an easter egg</span></span></span> student team.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Problem</h3>
+          <p>Walking around Central Park in my hometown of Frisco, I kept noticing how much history was hiding in plain sight: the murals, the longhorn statues, decades of stories that almost nobody stopped to notice. Whatever was around to help people explore the park felt flat and generic; it told you where to go, not why a place actually mattered.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Solution</h3>
+          <p>I helped design an AR mobile experience where scanning a specific mural in the park brings it to life: a longhorn renders dynamically on screen, moving, alongside curated historical facts and storytelling cards. The magic was in the overlay, taking something physical and static and layering digital storytelling directly on top of it, right where you're standing.</p>
+        </div>
+        <div class="case-block">
+          <h3 class="case-block-title">Outcome</h3>
+          <p>Watching people who'd walked past that same mural a hundred times suddenly stop, pull out their phone, and actually read the history, that was the moment this project justified itself. The pilot cohort showed a 35% increase in user engagement. The project itself came together at Central Park in Frisco, and I presented the findings at Southern Methodist University.</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-number">06</div>
+  </section>
+
+  <section class="section section--about" id="about" data-section="07">
+    <div class="about-grid">
+      <div class="about-image-wrap parallax-container">
+        <div class="about-image-inner parallax-inner">
+          <img src="assets/7.jpg" alt="Akhil Mulukutla" class="about-img hover-zoom" onerror="this.parentElement.classList.add('img-fallback')" />
+          <div class="img-placeholder-text">AKHIL</div>
+        </div>
+        <div class="about-image-caption">Akhil Mulukutla<br/>Texas, USA</div>
+      </div>
+      <div class="about-content">
+        <div class="about-label">Behind the Pixels</div>
+        <blockquote class="about-statement">
+          "I believe good software needs to be both highly functional and engaging for the end user."
+        </blockquote>
+
+        <div class="about-education">
+          <h3 class="about-section-title">Education</h3>
+          <div class="edu-item">
+            <span class="edu-degree">Masters in Creative Technology: AI Integration</span>
+            <span class="edu-school">Southern Methodist University</span>
+          </div>
+          <div class="edu-item">
+            <span class="edu-degree">Bachelors in Technology and Emerging Communication: Design and Production</span>
+            <span class="edu-school">University of Texas at Dallas</span>
+          </div>
+        </div>
+
+        <div class="about-expertise">
+          <h3 class="about-section-title">Expertise</h3>
+
+          <div class="expertise-category">
+            <div class="expertise-category-label">Emerging Tech</div>
+            <div class="expertise-tags">
+              <span class="expertise-tag">Prompt Engineering for UX</span>
+              <span class="expertise-tag">Conversational UI (CUI)</span>
+              <span class="expertise-tag">Automated Prototyping</span>
+              <span class="expertise-tag">AI-Assisted Design</span>
+              <span class="expertise-tag">Synthetic User Testing</span>
+              <span class="expertise-tag">AI-Assisted Asset Generation</span>
+              <span class="expertise-tag">LLM-Integrated Interfaces</span>
+              <span class="expertise-tag">Personalized User Experiences</span>
+              <span class="expertise-tag">Predictive Interaction Models</span>
+              <span class="expertise-tag">Enterprise Agentic Design</span>
+              <span class="expertise-tag">HITL</span>
+            </div>
+          </div>
+
+          <div class="expertise-category">
+            <div class="expertise-category-label">Design</div>
+            <div class="expertise-tags">
+              <span class="expertise-tag">Enterprise Design Thinking</span>
+              <span class="expertise-tag">Intent-Driven UX</span>
+              <span class="expertise-tag">Explainable AI (XAI)</span>
+              <span class="expertise-tag">Design Systems</span>
+              <span class="expertise-tag">Info Architecture</span>
+            </div>
+          </div>
+
+          <div class="expertise-category">
+            <div class="expertise-category-label">Process</div>
+            <div class="expertise-tags">
+              <span class="expertise-tag">User Research</span>
+              <span class="expertise-tag">Usability Testing</span>
+              <span class="expertise-tag">Accessibility (WCAG)</span>
+              <span class="expertise-tag easter-egg-trigger" data-egg="hcd">Human Centered Design<div class="easter-egg-popup" id="egg-hcd"><span class="pixel-egg" aria-hidden="true"></span><span class="easter-egg-popup-text pixel-font">you found an easter egg</span></div></span>
+              <span class="expertise-tag">Iterative Design</span>
+            </div>
+          </div>
+
+          <div class="expertise-category">
+            <div class="expertise-category-label">Tools</div>
+            <div class="expertise-tags">
+              <span class="expertise-tag">Figma</span>
+              <span class="expertise-tag">Figjam AI</span>
+              <span class="expertise-tag">Relume</span>
+              <span class="expertise-tag">v0.dev</span>
+              <span class="expertise-tag">Jasper</span>
+              <span class="expertise-tag">Adobe Creative Suite</span>
+              <span class="expertise-tag">HTML / CSS / JavaScript</span>
+              <span class="expertise-tag">Miro</span>
+              <span class="expertise-tag">Git</span>
+              <span class="expertise-tag">Jira</span>
+            </div>
+          </div>
+
+          <div class="expertise-category">
+            <div class="expertise-category-label">Leadership</div>
+            <div class="expertise-tags">
+              <span class="expertise-tag">Stakeholder Alignment</span>
+              <span class="expertise-tag">Cross-Functional Collaboration</span>
+              <span class="expertise-tag">Agile Methodology</span>
+              <span class="expertise-tag">Developer Handoff</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-other-work">
+          <h3 class="about-section-title">Other Work</h3>
+          <div class="other-work-list">
+
+            <!-- Sublime Slimes Easter Egg -->
+            <div class="other-work-item other-work-item--easter-egg" id="slimeToggleZone" onclick="toggleSlimeGallery(event)" role="button" tabindex="0" aria-label="Toggle Sublime Slimes gallery">
+              <span class="other-work-name pixel-font">Sublime Slimes</span>
+              <span class="other-work-desc">A generative slime NFT collection — every trait coded and every slime drawn by me, built as a hands-on way to learn generative art.</span>
+              <button class="other-work-link pixel-font pixel-link" id="slimeBtn">[ VIEW NOW → ]</button>
+            </div>
+
+            <!-- Slime Gallery Dropdown -->
+            <div class="slime-gallery-dropdown" id="slimeGallery">
+              <div class="slime-gallery-header">
+                <span class="pixel-font slime-gallery-title">☆ SUBLIME SLIMES GALLERY ☆</span>
+                <button class="slime-gallery-close pixel-font" onclick="closeSlimeGallery()">[ × CLOSE ]</button>
+              </div>
+              <div class="slime-gallery-grid" id="slimeGalleryGrid"></div>
+            </div>
+
+          </div>
+
+          <a href="https://mywebar.com/p/Project_0_t72ak73r1n" target="_blank" rel="noopener" class="other-work-item watch-dance-btn">
+            <span class="other-work-name">Watch me dance!</span>
+            <span class="other-work-desc">Yes, really. Tap to watch — you won't regret it (or maybe you will).</span>
+            <span class="block-hover">Watch now</span>
+          </a>
+
+          <a href="https://mywebar.com/p/Project_0_t72ak73r1n" target="_blank" rel="noopener" class="other-work-item watch-dance-card">
+            <span class="other-work-name">Watch me dance</span>
+            <span class="other-work-desc">Scan the code for a short, unscripted, and mildly embarrassing dance clip.</span>
+            <img src="assets/watch-me-dance-qr.png" alt="QR code to watch Akhil dance" class="watch-dance-qr" />
+          </a>
+        </div>
+
+        <div class="about-contact">
+          <div class="contact-dropdown-wrap">
+            <button class="btn btn--primary" id="contactBtn" onclick="toggleContactDropdown()">Get in Touch</button>
+            <div class="contact-dropdown" id="contactDropdown">
+              <a href="mailto:Mulu.Akhil@gmail.com" class="contact-dropdown-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                Mulu.Akhil@gmail.com
+              </a>
+            </div>
+          </div>
+          <a href="assets/resume.pdf" download="Akhil_Mulukutla_Resume.pdf" class="btn btn--outline">Download CV</a>
+        </div>
+      </div>
+    </div>
+    <div class="section-number">07</div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img src="logo.png" alt="AM Logo" class="footer-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="footer-logo" style="display:none">AM</span>
+        <span class="footer-tagline">Akhil Mulukutla — Designer &amp; Creative <span class="easter-egg-trigger" data-egg="footer-tech">Technologist<span class="easter-egg-popup" id="egg-footer-tech"><span class="pixel-egg" aria-hidden="true"></span><span class="easter-egg-popup-text pixel-font">you found an easter egg</span></span></span></span>
+      </div>
+      <div class="footer-right"></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Akhil Mulukutla. All Rights Reserved.</span>
+      <span>Made with precision in Texas.</span>
+    </div>
+  </footer>
+
+  <!-- PERSISTENT EGG SCORE BAR -->
+  <div class="egg-bar pixel-font" id="eggBar">
+    <span class="egg-bar-score">EGGS FOUND: <span id="eggBarCount">0</span> / <span id="eggBarTotal">0</span></span>
+    <button type="button" class="egg-bar-reset pixel-font" id="eggResetBtn" aria-label="Reset easter egg progress">RESET</button>
+    <a href="mailto:Mulu.Akhil@gmail.com" class="egg-bar-email">Mulu.Akhil@gmail.com — email me if you want me to tell you where the rest are.</a>
+  </div>
+
+  <script>
+  /* ============================================
+     CUSTOM CURSOR
+  ============================================ */
+  (function () {
+    const dot  = document.getElementById('cursor');
+    const ring = document.getElementById('cursorRing');
+    let mX = -200, mY = -200, rX = -200, rY = -200;
+    document.addEventListener('mousemove', e => { mX = e.clientX; mY = e.clientY; }, { passive: true });
+    document.addEventListener('mouseleave', () => { dot.style.opacity = '0'; ring.style.opacity = '0'; });
+    document.addEventListener('mouseenter', () => { dot.style.opacity = '1'; ring.style.opacity = '1'; });
+    function tick() {
+      dot.style.left = mX + 'px'; dot.style.top = mY + 'px';
+      rX += (mX - rX) * 0.13; rY += (mY - rY) * 0.13;
+      ring.style.left = rX + 'px'; ring.style.top = rY + 'px';
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+    function bindHover(sel, cls) {
+      document.querySelectorAll(sel).forEach(el => {
+        el.addEventListener('mouseenter', () => ring.classList.add(cls));
+        el.addEventListener('mouseleave', () => ring.classList.remove(cls));
+      });
+    }
+    function refreshHover() {
+      bindHover('a, button, .block-hover, .meta-tag, .expertise-tag, .btn, .easter-egg-trigger', 'is-hovering-link');
+      bindHover('.magnetic-title', 'is-magnetic');
+    }
+    refreshHover();
+    window._refreshCursorHover = refreshHover;
+  })();
+
+  /* ============================================
+     NAV COUNTER
+  ============================================ */
+  (function () {
+    const counter  = document.getElementById('navCounter');
+    const sections = Array.from(document.querySelectorAll('.section[data-section]'));
+    const total    = sections.length;
+    function update() {
+      const mid = window.scrollY + window.innerHeight * 0.45;
+      let active = sections[0];
+      sections.forEach(s => { if (s.offsetTop <= mid) active = s; });
+      counter.textContent = active.getAttribute('data-section').padStart(2,'0') + ' / ' + String(total).padStart(2,'0');
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+
+  /* ============================================
+     PROGRESS BAR
+  ============================================ */
+  (function () {
+    const bar = document.createElement('div');
+    bar.className = 'progress-bar';
+    document.body.appendChild(bar);
+    window.addEventListener('scroll', () => {
+      bar.style.width = Math.min(window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100, 100) + '%';
+    }, { passive: true });
+  })();
+
+  /* ============================================
+     REVEAL ON SCROLL
+  ============================================ */
+  (function () {
+    const els = document.querySelectorAll('.case-header, .case-image-wrap, .hero-text, .about-content, .about-image-wrap, .photos-header');
+    els.forEach(el => el.classList.add('reveal'));
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(el => obs.observe(el));
+  })();
+
+  /* ============================================
+     DIRECTIONAL SCROLL REVEALS
+     - Titles rise up and stay
+     - RPSO squares / expertise categories / other work drop down
+     - Hero slogan slides in from the left while it types
+  ============================================ */
+  (function () {
+    const dirObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); dirObs.unobserve(e.target); }
+      });
+    }, { threshold: 0.15 });
+
+    // Upward reveal — main hero title, staggered line by line, then stays up
+    document.querySelectorAll('.hero-heading-line').forEach((el, i) => {
+      el.classList.add('reveal-up');
+      el.style.transitionDelay = (i * 110) + 'ms';
+      dirObs.observe(el);
+    });
+
+    // Downward reveal — RPSO squares (case-block), expertise categories, other work items
+    document.querySelectorAll('.case-body').forEach(group => {
+      Array.from(group.children).forEach((el, i) => {
+        el.classList.add('reveal-down');
+        el.style.transitionDelay = (i * 90) + 'ms';
+        dirObs.observe(el);
+      });
+    });
+    document.querySelectorAll('.about-expertise .expertise-category').forEach((el, i) => {
+      el.classList.add('reveal-down');
+      el.style.transitionDelay = (i * 90) + 'ms';
+      dirObs.observe(el);
+    });
+    document.querySelectorAll('.other-work-item').forEach((el, i) => {
+      el.classList.add('reveal-down');
+      el.style.transitionDelay = (i * 90) + 'ms';
+      dirObs.observe(el);
+    });
+
+    // Rightward reveal + typewriter — hero slogan
+    const slogan = document.querySelector('.hero-slogan');
+    if (slogan) {
+      const originalHTML = slogan.innerHTML;
+      slogan.classList.add('reveal-right');
+      slogan.innerHTML = '';
+
+      function typeHTML(el, html, speed) {
+        let i = 0;
+        (function step() {
+          if (i >= html.length) return;
+          if (html[i] === '<') {
+            const close = html.indexOf('>', i);
+            if (close === -1) { el.innerHTML += html.slice(i); return; }
+            el.innerHTML += html.slice(i, close + 1);
+            i = close + 1;
+            step();
+            return;
+          }
+          el.innerHTML += html[i];
+          i++;
+          setTimeout(step, speed);
+        })();
+      }
+
+      const sloganObs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            slogan.classList.add('visible');
+            typeHTML(slogan, originalHTML, 13); // "somewhat fast" typing speed
+            sloganObs.unobserve(slogan);
+          }
+        });
+      }, { threshold: 0.3 });
+      sloganObs.observe(slogan);
+    }
+  })();
+
+  /* ============================================
+     MAGNETIC TITLES
+  ============================================ */
+  document.querySelectorAll('.magnetic-title').forEach(el => {
+    el.addEventListener('mousemove', e => {
+      const r = el.getBoundingClientRect();
+      el.style.transform = `translate(${(e.clientX - r.left - r.width/2)*0.08}px,${(e.clientY - r.top - r.height/2)*0.08}px)`;
+    });
+    el.addEventListener('mouseleave', () => el.style.transform = '');
+  });
+
+  /* ============================================
+     EXPLORE DROPDOWNS — entire box is clickable
+  ============================================ */
+  function toggleExploreBox(id, box) {
+    const drop = document.getElementById(id);
+    const label = box.querySelector('.explore-label');
+    const isOpen = drop.classList.contains('open');
+
+    // Close all other open dropdowns
+    document.querySelectorAll('.explore-dropdown.open').forEach(d => {
+      if (d.id !== id) {
+        d.classList.remove('open', 'closing');
+        const prevBox = document.querySelector('[data-drop="' + d.id + '"]');
+        if (prevBox) {
+          prevBox.classList.remove('box-open');
+          const lbl = prevBox.querySelector('.explore-label');
+          if (lbl) lbl.textContent = 'Explore';
+        }
+      }
+    });
+
+    if (isOpen) {
+      drop.classList.add('closing');
+      drop.addEventListener('animationend', () => {
+        drop.classList.remove('open', 'closing');
+      }, { once: true });
+      box.classList.remove('box-open');
+      if (label) label.textContent = 'Explore';
+    } else {
+      drop.classList.remove('closing');
+      drop.classList.add('open');
+      box.classList.add('box-open');
+      if (label) label.textContent = 'Close ↑';
+      setTimeout(() => drop.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 60);
+    }
+  }
+
+  // Keyboard support for clickable boxes
+  document.querySelectorAll('.photo-category--clickable').forEach(box => {
+    box.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        const dropId = box.getAttribute('data-drop');
+        if (dropId) toggleExploreBox(dropId, box);
+      }
+    });
+  });
+
+  /* ============================================
+     SLIME GALLERY — clean animated open/close
+  ============================================ */
+  function buildSlimeGallery() {
+    const grid = document.getElementById('slimeGalleryGrid');
+    if (grid.children.length) return;
+    for (let i = 1; i <= 50; i++) {
+      const n = String(i).padStart(2, '0');
+      const item = document.createElement('div');
+      item.className = 'slime-thumb';
+      item.innerHTML = `<div class="slime-thumb-inner"><img src="assets/Slime${i}.png" alt="Slime #${n}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="slime-thumb-fallback pixel-font">#${n}</div></div><span class="slime-thumb-label pixel-font">Slime #${n}</span>`;
+      grid.appendChild(item);
+    }
+    if (window._refreshCursorHover) window._refreshCursorHover();
+  }
+
+  function toggleSlimeGallery(e) {
+    e.preventDefault();
+    const g = document.getElementById('slimeGallery');
+    const btn = document.getElementById('slimeBtn');
+    if (g.classList.contains('closing')) return;
+    if (!g.classList.contains('open')) {
+      buildSlimeGallery();
+      g.classList.add('open');
+      btn.textContent = '[ × CLOSE ]';
+      setTimeout(() => g.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 80);
+    } else {
+      closeSlimeGallery();
+    }
+  }
+
+  function closeSlimeGallery() {
+    const g = document.getElementById('slimeGallery');
+    const btn = document.getElementById('slimeBtn');
+    if (!g.classList.contains('open') || g.classList.contains('closing')) return;
+    g.classList.add('closing');
+    btn.textContent = '[ VIEW NOW → ]';
+    g.addEventListener('animationend', () => {
+      g.classList.remove('open', 'closing');
+    }, { once: true });
+  }
+
+  // Keyboard support for the whole-section clickable toggle zone
+  (function () {
+    const zone = document.getElementById('slimeToggleZone');
+    if (zone) {
+      zone.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleSlimeGallery(e);
+        }
+      });
+    }
+  })();
+
+  /* ============================================
+     CONTACT DROPDOWN
+  ============================================ */
+  function toggleContactDropdown() {
+    document.getElementById('contactDropdown').classList.toggle('open');
+  }
+  document.addEventListener('click', e => {
+    const wrap = document.querySelector('.contact-dropdown-wrap');
+    if (wrap && !wrap.contains(e.target)) document.getElementById('contactDropdown').classList.remove('open');
+  });
+
+  /* ============================================
+     HAMBURGER MENU
+  ============================================ */
+  (function () {
+    const btn  = document.getElementById('navHamburger');
+    const menu = document.getElementById('navMobileMenu');
+    const links = document.querySelectorAll('.nav-mobile-link');
+
+    function openMenu() {
+      btn.classList.add('is-open');
+      menu.classList.add('is-open');
+      btn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+      // Stagger animate each link
+      links.forEach((link, i) => {
+        link.style.opacity = '0';
+        link.style.transform = 'translateY(20px)';
+        setTimeout(() => {
+          link.style.transition = `opacity 0.4s var(--ease-out) ${i * 80}ms, transform 0.4s var(--ease-spring) ${i * 80}ms`;
+          link.style.opacity = '1';
+          link.style.transform = 'translateY(0)';
+        }, 20);
+      });
+    }
+
+    function closeMenu() {
+      btn.classList.remove('is-open');
+      menu.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+      // Reset link animation state
+      links.forEach(link => {
+        link.style.transition = '';
+        link.style.opacity = '';
+        link.style.transform = '';
+      });
+    }
+
+    btn.addEventListener('click', () => {
+      btn.classList.contains('is-open') ? closeMenu() : openMenu();
+    });
+
+    // Close on nav link click
+    document.querySelectorAll('.nav-mobile-link').forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    // Close on outside click
+    menu.addEventListener('click', e => {
+      if (e.target === menu) closeMenu();
+    });
+  })();
+
+  /* ============================================
+     EASTER EGG TRIGGERS + SCORE COUNTER
+     Proximity-based glow (mouse + touch), tap/click near = open
+  ============================================ */
+  (function () {
+    const triggers = Array.from(document.querySelectorAll('.easter-egg-trigger'));
+    const total = triggers.length;
+    const PROXIMITY = 42;       // px — mouse hover radius, "near", not pixel-perfect
+    const TOUCH_PROXIMITY = 110; // px — bigger radius for fingers, which are far less precise than a cursor
+    // Score always starts at 0 on page load and counts up during the visit —
+    // no restoring from localStorage, so old/stale progress can't carry over.
+    let found = new Set();
+    try { localStorage.removeItem('eggsFound'); } catch (e) { /* ignore */ }
+
+    const countEls = [document.getElementById('heroScoreCount'), document.getElementById('eggBarCount')];
+    const totalEls = [document.getElementById('heroScoreTotal'), document.getElementById('eggBarTotal')];
+
+    function renderScore() {
+      countEls.forEach(el => { if (el) el.textContent = found.size; });
+      totalEls.forEach(el => { if (el) el.textContent = total; });
+    }
+    renderScore();
+
+    function distanceToRect(x, y, rect) {
+      const dx = Math.max(rect.left - x, 0, x - rect.right);
+      const dy = Math.max(rect.top - y, 0, y - rect.bottom);
+      return Math.sqrt(dx * dx + dy * dy);
+    }
+
+    function nearestTrigger(x, y, radius) {
+      let best = null, bestDist = Infinity;
+      triggers.forEach(t => {
+        const d = distanceToRect(x, y, t.getBoundingClientRect());
+        if (d < bestDist) { bestDist = d; best = t; }
+      });
+      return bestDist <= radius ? best : null;
+    }
+
+    function setGlow(active) {
+      triggers.forEach(t => t.classList.toggle('egg-near', t === active));
+    }
+
+    function openEgg(trigger) {
+      const eggKey = trigger.dataset.egg;
+      const popup = document.getElementById('egg-' + eggKey);
+      if (!popup) return;
+      document.querySelectorAll('.easter-egg-popup.is-open').forEach(p => {
+        if (p !== popup) p.classList.remove('is-open');
+      });
+      popup.classList.toggle('is-open');
+
+      if (popup.classList.contains('is-open') && !found.has(eggKey)) {
+        found.add(eggKey);
+        renderScore();
+        const bar = document.getElementById('eggBar');
+        if (bar) {
+          bar.classList.add('egg-bar--pulse');
+          setTimeout(() => bar.classList.remove('egg-bar--pulse'), 500);
+        }
+      }
+    }
+
+    // Reset button — clears progress so someone else can hunt from zero
+    const resetBtn = document.getElementById('eggResetBtn');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        found = new Set();
+        try { localStorage.removeItem('eggsFound'); } catch (e) { /* ignore */ }
+        document.querySelectorAll('.easter-egg-popup.is-open').forEach(p => p.classList.remove('is-open'));
+        setGlow(null);
+        renderScore();
+      });
+    }
+
+    // Desktop: expanded-radius hover glow via mousemove
+    let rafPending = false, lastMouse = null;
+    document.addEventListener('mousemove', e => {
+      lastMouse = { x: e.clientX, y: e.clientY };
+      if (rafPending) return;
+      rafPending = true;
+      requestAnimationFrame(() => {
+        rafPending = false;
+        if (lastMouse) setGlow(nearestTrigger(lastMouse.x, lastMouse.y, PROXIMITY));
+      });
+    }, { passive: true });
+
+    // Guard against the "ghost" click most mobile browsers fire ~300ms
+    // after touchend on the same spot — without this, a single tap opens
+    // the egg via touchend, then the synthetic click immediately closes
+    // it again, making finds look like they aren't registering.
+    let ignoreNextClick = false;
+
+    // Click near a trigger (not just exactly on it) opens the popup
+    document.addEventListener('click', e => {
+      if (ignoreNextClick) { ignoreNextClick = false; return; }
+      const near = nearestTrigger(e.clientX, e.clientY, PROXIMITY);
+      if (near) {
+        e.stopPropagation();
+        openEgg(near);
+      } else {
+        document.querySelectorAll('.easter-egg-popup.is-open').forEach(p => p.classList.remove('is-open'));
+      }
+    });
+
+    // Touch: any touch on the screen — including a scroll drag — glows
+    // whichever egg is within the wider touch radius, for as long as the
+    // finger is down. It clears the instant the finger lifts, and if the
+    // lift happens near an egg, that egg opens (since touch has no hover).
+    document.addEventListener('touchstart', e => {
+      const t = e.touches[0];
+      setGlow(nearestTrigger(t.clientX, t.clientY, TOUCH_PROXIMITY));
+    }, { passive: true });
+
+    document.addEventListener('touchmove', e => {
+      const t = e.touches[0];
+      setGlow(nearestTrigger(t.clientX, t.clientY, TOUCH_PROXIMITY));
+    }, { passive: true });
+
+    document.addEventListener('touchend', e => {
+      const t = e.changedTouches[0];
+      const near = nearestTrigger(t.clientX, t.clientY, TOUCH_PROXIMITY);
+      setGlow(null);
+      if (near) {
+        e.preventDefault(); // stop the synthetic click from also firing
+        openEgg(near);
+      }
+      ignoreNextClick = true;
+      setTimeout(() => { ignoreNextClick = false; }, 500);
+    });
+  })();
+  </script>
+</body>
+</html>
